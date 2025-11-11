@@ -1,10 +1,9 @@
+# Smart_Light
+Control LED with ESP32-C3 project from ESP32‑C3 Wireless Adventure: A Comprehensive Guide to IoT book
 
-# IoT Projects from ESP32-C3 Book
-* [中文版](README_cn.md)
+Connects to WiFi, sometimes uses cloud service (e.g., ESP RainMaker) to allow remote command/control. 
 
-### About this book
-
-《ESP32-C3物联网工程项目指导》, _IoT Guidance based on ESP32-C3_ in English, is a book written by Espressif engineers, that provides detailed guidance on IoT development, including hardware design based on ESP32-C3, ESP-IDF, Wi-Fi configuration, ESP RainMaker, etc...
+Uses LEDC peripheral (PWM) to control LED brightness (and colour if RGB) on ESP32-C3.
 
 This repo contains the code example of builing a smart light from the book.
 
